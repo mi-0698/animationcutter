@@ -1,0 +1,29 @@
+{
+  "name": "AnimationCutter",
+  "id": "com.mi-0698.animationcutter",
+  "url": "https://mi-0698.github.io/animationcutter/index.json",
+  "author": "mi00",
+  "packages": {
+    "com.mi-0698.animationcutter": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.mi-0698.animationcutter",
+          "version": "1.0.0",
+          "displayName": "AnimationCutter",
+          "description": "",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/animationcutter/releases/download/v1.0.0/com.mi-0698.animationcutter-1.0.0.zip",
+          "zipSHA256": "838b593c23aba969e81f1ad4081019cb1d2591986e5ba504ac877a0fc17924d9"
+        }
+      }
+    }
+  }
+}
