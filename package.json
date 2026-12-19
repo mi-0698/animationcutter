@@ -1,8 +1,8 @@
 {
   "name": "com.mi-0698.animationcutter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "AnimationCutter",
-  "description": "",
+  "description": "アニメーションを切りたい部分でカットできます",
   "unity": "2022.3",
   "license": "MIT",
   "author": {

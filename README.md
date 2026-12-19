@@ -1,6 +1,6 @@
 # AnimationCutter
 
-Unity / VRChat tool package.
+アニメーションを切りたい部分でカットできます
 
 ## Package Info
 - **Package Name**: `com.mi-0698.animationcutter`
